@@ -16,9 +16,9 @@
 |tallennustila| 240gt ssd m.2 pcie levy|
 |gpu| Nvidia Geforce gtx 1050 2gt pci-e kortti|
 |os| windows 10 home|
-|internet| 200mbs Dna Valokuitu|
+|internet| 400mbs Dna Valokuitu|
 
-## HP Pavilion laptop koneen specsit
+## HP Pavilion laptop (dead) koneen specsit
 |osa| malli|
 |----| -----|
 |cpu| amd a10 4-cores|
@@ -26,9 +26,9 @@
 |tallennustila| 750gt sata-levy|
 |gpu| Amd Hyprid graphics (cpu+additional gpu)|
 |os| opensuse|
-|internet| 200mbs Dna Valokuitu|
+|internet| 400mbs Dna Valokuitu|
 
-## Acer Aspire Desktop koneen specsit
+## Acer Aspire Desktop (kaapissa) koneen specsit
 |osa| malli|
 |-----| -----|
 |cpu| intel pentium g|
@@ -36,4 +36,4 @@
 |tallennustila| 500gt sata|
 |gpu| nvidia gpu|
 |os| windows 7|
-|internet| 200mbs Dna Valokuitu|
+|internet| 400mbs Dna Valokuitu|
