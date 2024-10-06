@@ -16,7 +16,7 @@
 |tallennustila| samsung 1t ssd m.2 pcie levy|
 |gpu| Nvidia Geforce gtx 1050 2gt pci-e kortti|
 |os| windows 10 home|
-|internet| 400mbs Dna Valokuitu|
+|internet| 600mbs Dna Kaapeli Valokuitu|
 
 ## HP Pavilion laptop (dead) koneen specsit
 |osa| malli|
