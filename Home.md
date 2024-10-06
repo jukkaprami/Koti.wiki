@@ -41,7 +41,7 @@
 |osa| malli|
 | ----| -----|
 |cpu| Amd Ryzen 5600h|
-|ram| 16gt ddr4|
+|ram| 32gt ddr4|
 |tallennustila| samsung 512gt m.2 ssd + kingston 2t m.2 ssd|
 |gpu| nvidia geforce gtx 3050 ti 4gt + amd radeon graphics in cpu|
 |os| windows 11|
